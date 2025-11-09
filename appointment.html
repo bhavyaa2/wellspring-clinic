@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Request Appointment — WellSpring Family Clinic</title>
+  <meta name="description" content="Request an appointment at WellSpring Family Clinic via our online form." />
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">WellSpring Family Clinic</a>
+      <button id="nav-toggle" aria-expanded="false" aria-controls="main-nav" class="nav-toggle">☰</button>
+      <nav id="main-nav" class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="bmi.html">BMI Calculator</a></li>
+          <li><a class="active" href="appointment.html">Appointment</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title animate">Appointment Request</h1>
+    <p class="animate">Complete the form and we will contact you to confirm availability.</p>
+
+    <section class="form-card animate">
+      <form id="appointment-form" novalidate>
+        <label for="name">Full name</label>
+        <input id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" required>
+
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" inputmode="tel" required>
+
+        <label for="date">Preferred date</label>
+        <input id="date" name="date" type="date" required>
+
+        <label for="message">Message (reason for visit)</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit" class="btn">Submit request</button>
+      </form>
+
+      <div id="appointment-message" aria-live="polite" class="form-message"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>WellSpring Family Clinic</h4>
+      </div>
+    </div>
+    <div class="copyright container">© <span id="year-4"></span> WellSpring Family Clinic</div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>

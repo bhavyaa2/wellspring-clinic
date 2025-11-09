@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BMI Calculator — WellSpring Family Clinic</title>
+  <meta name="description" content="Calculate your Body Mass Index (BMI) using height and weight." />
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">WellSpring Family Clinic</a>
+      <button id="nav-toggle" aria-expanded="false" aria-controls="main-nav" class="nav-toggle">☰</button>
+      <nav id="main-nav" class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a class="active" href="bmi.html">BMI Calculator</a></li>
+          <li><a href="appointment.html">Appointment</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title animate">BMI Calculator</h1>
+    <p class="animate">Enter your height and weight to calculate your BMI and see the health category.</p>
+
+    <section class="bmi-card animate" aria-labelledby="bmi-title">
+      <h2 id="bmi-title">Calculate BMI</h2>
+
+      <form id="bmi-form" novalidate>
+        <label for="height">Height (cm or m)</label>
+        <input id="height" name="height" inputmode="decimal" placeholder="e.g. 170 or 1.70" required>
+
+        <label for="weight">Weight (kg)</label>
+        <input id="weight" name="weight" inputmode="decimal" placeholder="e.g. 72.5" required>
+
+        <button type="submit" class="btn">Calculate</button>
+      </form>
+
+      <div id="bmi-result" class="bmi-result" aria-live="polite"></div>
+      <p class="bmi-note">Note: BMI is a screening tool and does not diagnose health. See a clinician for a full assessment.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>WellSpring Family Clinic</h4>
+      </div>
+    </div>
+    <div class="copyright container">© <span id="year-3"></span> WellSpring Family Clinic</div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
+

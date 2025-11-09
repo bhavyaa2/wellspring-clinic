@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — WellSpring Family Clinic</title>
+  <meta name="description" content="Contact WellSpring Family Clinic, address, phone and contact form." />
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">WellSpring Family Clinic</a>
+      <button id="nav-toggle" aria-expanded="false" aria-controls="main-nav" class="nav-toggle">☰</button>
+      <nav id="main-nav" class="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="bmi.html">BMI Calculator</a></li>
+          <li><a href="appointment.html">Appointment</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 class="section-title animate">Contact us</h1>
+
+    <section class="contact-grid">
+      <div class="contact-details animate">
+        <h2>Visit or call</h2>
+        <address>
+          1 tarneit<br> Melbourne, VIC 3000<br>
+          Phone: <a href="tel:+6100000000">+61 000000000</a><br>
+          Email: <a href="mailto:info@wellspringclinic.example">info@wellspringclinic.example</a>
+        </address>
+        <h3>Map</h3>
+        <!-- Simple embedded map: update the src to your Google Map embed or use static map image -->
+        <iframe
+          title="WellSpring Clinic map"
+          src="https://www.google.com/maps?q=Melbourne&output=embed"
+          loading="lazy"
+          aria-label="Map of clinic"
+          ></iframe>
+      </div>
+
+      <div class="contact-form animate">
+        <h2>Send a message</h2>
+        <!-- This form will use client-side JavaScript to POST to an email service (instructions below) -->
+        <form id="contact-form" novalidate>
+          <label for="c-name">Name</label>
+          <input id="c-name" name="name" required>
+
+          <label for="c-email">Email</label>
+          <input id="c-email" name="email" type="email" required>
+
+          <label for="c-message">Message</label>
+          <textarea id="c-message" name="message" rows="5" required></textarea>
+
+          <button type="submit" class="btn">Send message</button>
+        </form>
+
+        <div id="contact-status" aria-live="polite" class="form-message"></div>
+
+        <p class="small">If you prefer, you can email us directly at <a href="mailto:info@wellspringclinic.example">info@wellspringclinic.example</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>WellSpring Family Clinic</h4>
+      </div>
+    </div>
+    <div class="copyright container">© <span id="year-6"></span> WellSpring Family Clinic</div>
+  </footer>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
